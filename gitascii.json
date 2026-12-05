@@ -23091,7 +23091,7 @@
         "charset": "minimal",
         "detail": "medium",
         "contrast": 0,
-        "accentColor": "github-auto"
+        "accentColor": "#ff00ff"
       },
       "locked": false,
       "visible": true,
@@ -23112,7 +23112,7 @@
   "templateId": "cyberpunk",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796461507229_wki4v",
-    "updatedAt": "2026-12-05T09:05:08.674Z"
+    "revision": "rev_1796461544042_djmzj",
+    "updatedAt": "2026-12-05T09:05:45.528Z"
   }
 }

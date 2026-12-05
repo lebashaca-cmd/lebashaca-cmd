@@ -11550,7 +11550,7 @@
           "██ ▀█ ██ ██    ██    ██    ██    ▄▄ ██  ▀██▄       ██       ██    ██   ",
           "██   ███  ▀████▀     ██     ▀████▀  ██    ██ ███████▀ ██████▀     ██   "
         ],
-        "accentColor": "github-auto",
+        "accentColor": "#ff00ff",
         "hideBorder": false
       },
       "locked": false,
@@ -23112,7 +23112,7 @@
   "templateId": "cyberpunk",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796461544042_djmzj",
-    "updatedAt": "2026-12-05T09:05:45.528Z"
+    "revision": "rev_1796461559256_n0icp",
+    "updatedAt": "2026-12-05T09:06:00.708Z"
   }
 }
